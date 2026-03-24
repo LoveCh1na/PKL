@@ -1,0 +1,10 @@
+# PKL Application Configuration
+
+spring:
+  application:
+    name: PKL
+  profiles:
+    active: dev
+
+server:
+  port: 8080
